@@ -1,0 +1,55 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+
+.left {
+  width: 50%;
+  background: #f2f2f2;
+  padding: 20px;
+}
+
+.left ul {
+  list-style: none;
+  padding: 0;
+}
+
+.left li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: white;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+
+.right {
+  width: 50%;
+  padding: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+}
+
+button {
+  padding: 10px;
+  background: orange;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
